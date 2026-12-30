@@ -1,0 +1,1363 @@
+clicked_at,site,visitor_id,channel,contact_type
+2026-09-01 08:07,yoga-studio,v0737,Google Maps,form
+2026-09-01 09:00,flower-shop,v0002,Google Search,whatsapp
+2026-09-01 09:29,pottery-studio,v0898,Google Search,form
+2026-09-01 09:32,music-lessons,v0253,Google Search,whatsapp
+2026-09-01 09:56,book-shop,v0434,Direct,whatsapp
+2026-09-01 10:19,music-lessons,v0249,Social,form
+2026-09-01 12:23,music-lessons,v0251,Direct,form
+2026-09-01 12:49,music-lessons,v0248,Google Search,whatsapp
+2026-09-01 13:48,flower-shop,v0008,Direct,form
+2026-09-01 14:46,flower-shop,v0003,Google Search,email
+2026-09-01 14:49,music-lessons,v0251,Direct,form
+2026-09-01 15:05,music-lessons,v0252,Google Search,phone
+2026-09-01 15:17,flower-shop,v0005,Google Search,whatsapp
+2026-09-01 15:39,flower-shop,v0006,Google Search,whatsapp
+2026-09-01 15:54,music-lessons,v0251,Direct,form
+2026-09-01 16:20,flower-shop,v0007,Google Search,form
+2026-09-01 16:22,yoga-studio,v0738,Google Search,whatsapp
+2026-09-01 16:33,music-lessons,v0248,Google Search,whatsapp
+2026-09-01 16:39,flower-shop,v0001,Google Search,whatsapp
+2026-09-01 16:40,book-shop,v0436,Google Search,form
+2026-09-01 17:33,book-shop,v0432,Direct,whatsapp
+2026-09-01 17:33,flower-shop,v0004,Google Search,email
+2026-09-01 17:50,flower-shop,v0003,Google Search,email
+2026-09-01 17:59,flower-shop,v0003,Google Search,email
+2026-09-01 18:53,pottery-studio,v0897,Google Search,form
+2026-09-01 19:51,flower-shop,v0008,Direct,form
+2026-09-01 20:08,pottery-studio,v0898,Google Search,form
+2026-09-01 20:19,book-shop,v0435,Google Search,whatsapp
+2026-09-01 20:47,music-lessons,v0250,Google Search,whatsapp
+2026-09-01 20:59,book-shop,v0433,Google Maps,form
+2026-09-02 08:54,book-shop,v0437,Direct,whatsapp
+2026-09-02 09:00,flower-shop,v0010,Google Search,whatsapp
+2026-09-02 09:06,flower-shop,v0009,Google Search,whatsapp
+2026-09-02 10:19,book-shop,v0439,Google Search,form
+2026-09-02 11:40,book-shop,v0438,Google Search,form
+2026-09-02 14:07,flower-shop,v0011,Google Search,email
+2026-09-02 15:38,pottery-studio,v0899,Google Maps,whatsapp
+2026-09-02 15:55,book-shop,v0438,Google Search,form
+2026-09-02 16:07,yoga-studio,v0740,Google Search,whatsapp
+2026-09-02 18:03,flower-shop,v0012,Google Search,phone
+2026-09-02 18:14,yoga-studio,v0739,Social,phone
+2026-09-02 20:03,music-lessons,v0254,Direct,phone
+2026-09-02 20:13,yoga-studio,v0741,Google Search,form
+2026-09-02 21:09,book-shop,v0440,Google Search,form
+2026-09-02 21:12,music-lessons,v0255,Google Search,whatsapp
+2026-09-03 09:28,yoga-studio,v0744,Google Search,whatsapp
+2026-09-03 10:28,yoga-studio,v0742,Google Search,whatsapp
+2026-09-03 10:45,flower-shop,v0018,Google Search,whatsapp
+2026-09-03 10:58,yoga-studio,v0743,Social,phone
+2026-09-03 11:33,flower-shop,v0014,Direct,whatsapp
+2026-09-03 11:38,music-lessons,v0257,Social,whatsapp
+2026-09-03 12:18,flower-shop,v0016,Social,email
+2026-09-03 12:25,music-lessons,v0256,Google Search,whatsapp
+2026-09-03 12:27,flower-shop,v0019,Google Search,form
+2026-09-03 12:49,book-shop,v0443,Google Search,whatsapp
+2026-09-03 13:19,flower-shop,v0017,Google Search,form
+2026-09-03 14:02,music-lessons,v0260,Google Search,phone
+2026-09-03 14:16,book-shop,v0442,Google Search,whatsapp
+2026-09-03 14:51,music-lessons,v0258,Direct,whatsapp
+2026-09-03 16:30,book-shop,v0443,Google Search,whatsapp
+2026-09-03 16:30,music-lessons,v0257,Social,whatsapp
+2026-09-03 16:48,flower-shop,v0018,Google Search,whatsapp
+2026-09-03 17:02,book-shop,v0441,Google Search,phone
+2026-09-03 17:09,flower-shop,v0015,Direct,whatsapp
+2026-09-03 17:56,book-shop,v0443,Google Search,whatsapp
+2026-09-03 18:05,yoga-studio,v0742,Google Search,whatsapp
+2026-09-03 18:33,yoga-studio,v0742,Google Search,whatsapp
+2026-09-03 18:42,music-lessons,v0259,Direct,whatsapp
+2026-09-03 18:44,book-shop,v0444,Google Search,whatsapp
+2026-09-03 18:51,music-lessons,v0257,Social,whatsapp
+2026-09-03 19:12,music-lessons,v0259,Direct,whatsapp
+2026-09-03 19:30,music-lessons,v0258,Direct,whatsapp
+2026-09-03 19:52,flower-shop,v0019,Google Search,form
+2026-09-03 20:37,flower-shop,v0013,Social,form
+2026-09-04 08:20,pottery-studio,v0900,Google Search,form
+2026-09-04 09:44,book-shop,v0447,Google Search,whatsapp
+2026-09-04 11:23,yoga-studio,v0746,Direct,email
+2026-09-04 11:35,book-shop,v0447,Google Search,whatsapp
+2026-09-04 12:02,book-shop,v0445,Google Search,phone
+2026-09-04 12:46,pottery-studio,v0900,Google Search,form
+2026-09-04 13:20,book-shop,v0446,Google Search,whatsapp
+2026-09-04 13:44,yoga-studio,v0745,Social,email
+2026-09-04 16:14,flower-shop,v0020,Google Search,whatsapp
+2026-09-04 17:04,book-shop,v0449,Google Search,whatsapp
+2026-09-04 17:42,book-shop,v0446,Google Search,whatsapp
+2026-09-04 17:55,pottery-studio,v0900,Google Search,form
+2026-09-04 19:49,book-shop,v0446,Google Search,whatsapp
+2026-09-04 20:27,yoga-studio,v0747,Google Search,form
+2026-09-04 20:44,book-shop,v0448,Social,form
+2026-09-04 20:46,yoga-studio,v0745,Social,email
+2026-09-04 21:37,yoga-studio,v0748,Direct,phone
+2026-09-04 21:40,book-shop,v0450,Google Search,whatsapp
+2026-09-05 08:28,flower-shop,v0024,Google Maps,whatsapp
+2026-09-05 10:03,music-lessons,v0264,Google Maps,whatsapp
+2026-09-05 10:29,flower-shop,v0022,Google Search,form
+2026-09-05 10:40,book-shop,v0455,Google Search,form
+2026-09-05 10:51,yoga-studio,v0750,Google Search,whatsapp
+2026-09-05 11:05,book-shop,v0453,Google Maps,whatsapp
+2026-09-05 11:14,yoga-studio,v0752,Google Maps,email
+2026-09-05 11:15,book-shop,v0456,Google Search,email
+2026-09-05 11:24,flower-shop,v0021,Direct,form
+2026-09-05 12:17,flower-shop,v0024,Google Maps,whatsapp
+2026-09-05 13:09,music-lessons,v0261,Google Search,form
+2026-09-05 13:11,yoga-studio,v0751,Social,whatsapp
+2026-09-05 13:47,music-lessons,v0262,Google Search,phone
+2026-09-05 14:43,yoga-studio,v0749,Google Search,whatsapp
+2026-09-05 14:47,book-shop,v0457,Google Maps,whatsapp
+2026-09-05 15:37,book-shop,v0454,Social,whatsapp
+2026-09-05 15:43,yoga-studio,v0750,Google Search,whatsapp
+2026-09-05 16:19,music-lessons,v0264,Google Maps,whatsapp
+2026-09-05 16:59,flower-shop,v0023,Google Search,form
+2026-09-05 17:44,pottery-studio,v0901,Google Search,whatsapp
+2026-09-05 18:26,flower-shop,v0022,Google Search,form
+2026-09-05 19:55,music-lessons,v0263,Google Search,email
+2026-09-05 20:24,book-shop,v0451,Google Search,whatsapp
+2026-09-05 20:48,flower-shop,v0021,Direct,form
+2026-09-05 21:03,book-shop,v0452,Google Search,whatsapp
+2026-09-05 21:54,flower-shop,v0025,Direct,form
+2026-09-06 08:44,music-lessons,v0267,Direct,whatsapp
+2026-09-06 09:08,book-shop,v0460,Direct,form
+2026-09-06 09:26,book-shop,v0458,Google Search,form
+2026-09-06 09:59,yoga-studio,v0754,Social,form
+2026-09-06 10:36,book-shop,v0464,Social,whatsapp
+2026-09-06 10:39,book-shop,v0463,Google Search,whatsapp
+2026-09-06 10:47,pottery-studio,v0902,Google Search,whatsapp
+2026-09-06 11:40,music-lessons,v0266,Google Search,whatsapp
+2026-09-06 12:48,yoga-studio,v0753,Google Maps,whatsapp
+2026-09-06 13:33,music-lessons,v0268,Social,form
+2026-09-06 13:57,music-lessons,v0266,Google Search,whatsapp
+2026-09-06 15:08,yoga-studio,v0753,Google Maps,whatsapp
+2026-09-06 16:37,flower-shop,v0029,Social,whatsapp
+2026-09-06 17:18,music-lessons,v0265,Google Search,email
+2026-09-06 19:25,book-shop,v0459,Google Search,whatsapp
+2026-09-06 19:38,flower-shop,v0027,Direct,whatsapp
+2026-09-06 20:16,book-shop,v0461,Direct,phone
+2026-09-06 20:20,book-shop,v0462,Google Search,whatsapp
+2026-09-06 21:10,flower-shop,v0028,Direct,whatsapp
+2026-09-06 21:38,flower-shop,v0026,Google Search,whatsapp
+2026-09-07 08:49,yoga-studio,v0757,Direct,phone
+2026-09-07 09:26,flower-shop,v0032,Google Maps,whatsapp
+2026-09-07 12:31,flower-shop,v0032,Google Maps,whatsapp
+2026-09-07 13:29,music-lessons,v0272,Google Maps,whatsapp
+2026-09-07 13:39,flower-shop,v0031,Direct,whatsapp
+2026-09-07 14:14,flower-shop,v0030,Social,form
+2026-09-07 14:30,yoga-studio,v0755,Google Search,form
+2026-09-07 14:42,yoga-studio,v0758,Direct,email
+2026-09-07 14:55,music-lessons,v0270,Direct,whatsapp
+2026-09-07 18:06,music-lessons,v0271,Direct,form
+2026-09-07 18:25,music-lessons,v0269,Direct,form
+2026-09-07 21:33,yoga-studio,v0757,Direct,phone
+2026-09-07 21:48,yoga-studio,v0756,Google Search,whatsapp
+2026-09-08 09:08,yoga-studio,v0761,Social,whatsapp
+2026-09-08 10:32,yoga-studio,v0762,Social,email
+2026-09-08 10:45,flower-shop,v0034,Google Search,whatsapp
+2026-09-08 10:53,music-lessons,v0273,Social,whatsapp
+2026-09-08 10:57,book-shop,v0468,Direct,whatsapp
+2026-09-08 11:47,flower-shop,v0033,Google Search,whatsapp
+2026-09-08 11:56,yoga-studio,v0760,Google Search,phone
+2026-09-08 13:12,book-shop,v0465,Google Search,whatsapp
+2026-09-08 14:18,book-shop,v0466,Social,phone
+2026-09-08 15:29,book-shop,v0467,Google Search,whatsapp
+2026-09-08 16:38,yoga-studio,v0759,Google Search,form
+2026-09-08 16:51,pottery-studio,v0903,Google Search,form
+2026-09-08 16:57,book-shop,v0465,Google Search,whatsapp
+2026-09-08 18:09,book-shop,v0469,Google Maps,whatsapp
+2026-09-08 18:19,yoga-studio,v0761,Social,whatsapp
+2026-09-08 18:29,yoga-studio,v0761,Social,whatsapp
+2026-09-08 19:26,book-shop,v0465,Google Search,whatsapp
+2026-09-09 08:14,flower-shop,v0037,Google Maps,form
+2026-09-09 09:12,flower-shop,v0037,Google Maps,form
+2026-09-09 09:13,pottery-studio,v0904,Google Search,whatsapp
+2026-09-09 09:32,book-shop,v0472,Direct,email
+2026-09-09 09:33,book-shop,v0476,Google Search,form
+2026-09-09 10:05,music-lessons,v0274,Google Search,form
+2026-09-09 10:59,book-shop,v0475,Direct,whatsapp
+2026-09-09 11:02,music-lessons,v0277,Google Search,email
+2026-09-09 11:24,book-shop,v0471,Direct,email
+2026-09-09 12:11,flower-shop,v0035,Google Search,email
+2026-09-09 12:48,flower-shop,v0038,Direct,whatsapp
+2026-09-09 14:12,flower-shop,v0039,Google Search,whatsapp
+2026-09-09 14:42,flower-shop,v0036,Social,whatsapp
+2026-09-09 14:59,music-lessons,v0274,Google Search,form
+2026-09-09 15:00,book-shop,v0477,Google Maps,whatsapp
+2026-09-09 15:43,music-lessons,v0275,Google Search,form
+2026-09-09 16:06,flower-shop,v0035,Google Search,email
+2026-09-09 16:42,book-shop,v0472,Direct,email
+2026-09-09 16:46,flower-shop,v0035,Google Search,email
+2026-09-09 16:49,music-lessons,v0276,Direct,phone
+2026-09-09 17:41,yoga-studio,v0763,Google Search,email
+2026-09-09 19:09,book-shop,v0473,Google Search,whatsapp
+2026-09-09 20:13,book-shop,v0470,Google Search,whatsapp
+2026-09-09 21:14,book-shop,v0474,Social,form
+2026-09-10 08:23,book-shop,v0479,Direct,whatsapp
+2026-09-10 10:19,book-shop,v0481,Google Search,whatsapp
+2026-09-10 11:25,flower-shop,v0040,Google Search,whatsapp
+2026-09-10 13:02,music-lessons,v0279,Google Search,whatsapp
+2026-09-10 14:21,music-lessons,v0280,Direct,form
+2026-09-10 14:43,flower-shop,v0041,Social,whatsapp
+2026-09-10 14:50,yoga-studio,v0764,Social,whatsapp
+2026-09-10 15:26,music-lessons,v0282,Direct,whatsapp
+2026-09-10 16:33,book-shop,v0481,Google Search,whatsapp
+2026-09-10 17:54,music-lessons,v0280,Direct,form
+2026-09-10 18:51,yoga-studio,v0764,Social,whatsapp
+2026-09-10 18:58,music-lessons,v0281,Google Search,whatsapp
+2026-09-10 19:12,book-shop,v0478,Google Maps,whatsapp
+2026-09-10 19:31,book-shop,v0480,Google Search,form
+2026-09-10 20:31,flower-shop,v0042,Social,form
+2026-09-10 21:19,music-lessons,v0278,Google Search,form
+2026-09-11 08:17,flower-shop,v0050,Social,whatsapp
+2026-09-11 08:56,music-lessons,v0285,Direct,phone
+2026-09-11 09:32,yoga-studio,v0765,Google Search,email
+2026-09-11 09:41,flower-shop,v0049,Google Search,whatsapp
+2026-09-11 10:48,book-shop,v0483,Social,whatsapp
+2026-09-11 11:42,flower-shop,v0049,Google Search,whatsapp
+2026-09-11 11:53,yoga-studio,v0766,Google Search,whatsapp
+2026-09-11 12:31,flower-shop,v0046,Direct,whatsapp
+2026-09-11 12:56,flower-shop,v0050,Social,whatsapp
+2026-09-11 13:11,flower-shop,v0048,Google Search,whatsapp
+2026-09-11 13:20,music-lessons,v0287,Google Maps,whatsapp
+2026-09-11 13:28,music-lessons,v0286,Google Search,whatsapp
+2026-09-11 14:25,flower-shop,v0044,Google Search,email
+2026-09-11 14:56,yoga-studio,v0767,Social,whatsapp
+2026-09-11 15:42,flower-shop,v0044,Google Search,email
+2026-09-11 15:47,flower-shop,v0045,Google Search,whatsapp
+2026-09-11 16:04,flower-shop,v0050,Social,whatsapp
+2026-09-11 16:28,music-lessons,v0284,Social,email
+2026-09-11 16:44,book-shop,v0484,Direct,whatsapp
+2026-09-11 17:31,flower-shop,v0044,Google Search,email
+2026-09-11 17:46,pottery-studio,v0905,Google Search,whatsapp
+2026-09-11 18:31,book-shop,v0482,Google Search,whatsapp
+2026-09-11 18:33,book-shop,v0485,Google Maps,form
+2026-09-11 18:39,book-shop,v0486,Google Search,whatsapp
+2026-09-11 18:47,flower-shop,v0047,Google Maps,whatsapp
+2026-09-11 19:48,flower-shop,v0049,Google Search,whatsapp
+2026-09-11 19:49,flower-shop,v0043,Direct,form
+2026-09-11 20:25,book-shop,v0484,Direct,whatsapp
+2026-09-11 20:32,book-shop,v0487,Direct,phone
+2026-09-11 21:08,music-lessons,v0283,Direct,email
+2026-09-12 08:25,flower-shop,v0052,Google Search,whatsapp
+2026-09-12 09:13,music-lessons,v0292,Google Search,email
+2026-09-12 10:21,yoga-studio,v0770,Google Search,whatsapp
+2026-09-12 10:26,book-shop,v0488,Google Maps,email
+2026-09-12 10:32,flower-shop,v0054,Google Search,form
+2026-09-12 11:34,music-lessons,v0291,Google Search,whatsapp
+2026-09-12 11:46,music-lessons,v0293,Direct,phone
+2026-09-12 12:32,yoga-studio,v0770,Google Search,whatsapp
+2026-09-12 14:05,book-shop,v0490,Social,phone
+2026-09-12 14:25,book-shop,v0491,Google Search,email
+2026-09-12 14:43,flower-shop,v0052,Google Search,whatsapp
+2026-09-12 14:47,flower-shop,v0053,Google Search,whatsapp
+2026-09-12 14:50,book-shop,v0490,Social,phone
+2026-09-12 15:00,pottery-studio,v0908,Google Search,form
+2026-09-12 15:30,book-shop,v0489,Google Search,whatsapp
+2026-09-12 15:44,yoga-studio,v0768,Google Search,whatsapp
+2026-09-12 16:20,music-lessons,v0288,Google Search,phone
+2026-09-12 17:21,pottery-studio,v0906,Google Maps,whatsapp
+2026-09-12 17:38,music-lessons,v0290,Google Search,email
+2026-09-12 17:45,yoga-studio,v0771,Direct,whatsapp
+2026-09-12 18:29,yoga-studio,v0769,Direct,whatsapp
+2026-09-12 19:12,music-lessons,v0288,Google Search,phone
+2026-09-12 19:20,pottery-studio,v0907,Google Search,form
+2026-09-12 20:03,music-lessons,v0289,Google Maps,whatsapp
+2026-09-12 21:30,yoga-studio,v0770,Google Search,whatsapp
+2026-09-12 21:59,flower-shop,v0051,Google Search,form
+2026-09-13 08:25,yoga-studio,v0773,Google Search,phone
+2026-09-13 11:30,book-shop,v0498,Direct,form
+2026-09-13 11:49,music-lessons,v0294,Google Search,form
+2026-09-13 12:08,yoga-studio,v0772,Google Search,whatsapp
+2026-09-13 15:04,music-lessons,v0294,Google Search,form
+2026-09-13 15:52,book-shop,v0499,Google Search,whatsapp
+2026-09-13 16:03,yoga-studio,v0773,Google Search,phone
+2026-09-13 17:23,book-shop,v0497,Direct,phone
+2026-09-13 17:56,music-lessons,v0295,Google Search,whatsapp
+2026-09-13 18:00,book-shop,v0494,Direct,form
+2026-09-13 18:08,book-shop,v0496,Google Search,form
+2026-09-13 18:45,book-shop,v0496,Google Search,form
+2026-09-13 18:59,flower-shop,v0055,Direct,whatsapp
+2026-09-13 19:14,music-lessons,v0294,Google Search,form
+2026-09-13 19:29,book-shop,v0493,Google Maps,whatsapp
+2026-09-13 19:57,book-shop,v0492,Direct,email
+2026-09-13 20:24,book-shop,v0496,Google Search,form
+2026-09-13 21:05,book-shop,v0495,Google Maps,whatsapp
+2026-09-13 21:15,book-shop,v0492,Direct,email
+2026-09-13 21:47,yoga-studio,v0773,Google Search,phone
+2026-09-13 21:51,flower-shop,v0056,Direct,whatsapp
+2026-09-14 08:13,book-shop,v0504,Google Search,form
+2026-09-14 08:23,book-shop,v0500,Direct,whatsapp
+2026-09-14 08:25,book-shop,v0507,Direct,whatsapp
+2026-09-14 09:01,yoga-studio,v0776,Direct,email
+2026-09-14 09:33,flower-shop,v0057,Google Search,whatsapp
+2026-09-14 09:54,flower-shop,v0065,Google Search,email
+2026-09-14 11:35,flower-shop,v0058,Social,whatsapp
+2026-09-14 11:49,book-shop,v0501,Social,whatsapp
+2026-09-14 12:25,book-shop,v0504,Google Search,form
+2026-09-14 13:13,book-shop,v0506,Direct,whatsapp
+2026-09-14 14:31,book-shop,v0505,Google Search,whatsapp
+2026-09-14 14:41,book-shop,v0501,Social,whatsapp
+2026-09-14 15:21,yoga-studio,v0774,Google Search,whatsapp
+2026-09-14 15:22,flower-shop,v0060,Social,whatsapp
+2026-09-14 15:27,book-shop,v0502,Google Maps,email
+2026-09-14 15:59,flower-shop,v0062,Google Maps,form
+2026-09-14 16:04,flower-shop,v0061,Google Search,phone
+2026-09-14 16:25,yoga-studio,v0775,Google Search,whatsapp
+2026-09-14 16:35,flower-shop,v0059,Google Search,form
+2026-09-14 16:40,book-shop,v0503,Google Search,form
+2026-09-14 17:13,music-lessons,v0297,Google Search,form
+2026-09-14 17:30,book-shop,v0503,Google Search,form
+2026-09-14 17:32,yoga-studio,v0777,Direct,whatsapp
+2026-09-14 17:43,flower-shop,v0064,Social,whatsapp
+2026-09-14 18:01,flower-shop,v0061,Google Search,phone
+2026-09-14 18:42,book-shop,v0504,Google Search,form
+2026-09-14 19:11,music-lessons,v0296,Google Search,phone
+2026-09-14 20:19,flower-shop,v0063,Google Search,email
+2026-09-14 21:17,book-shop,v0507,Direct,whatsapp
+2026-09-14 21:34,book-shop,v0506,Direct,whatsapp
+2026-09-14 21:42,yoga-studio,v0775,Google Search,whatsapp
+2026-09-15 09:35,yoga-studio,v0780,Social,email
+2026-09-15 09:49,book-shop,v0508,Google Search,whatsapp
+2026-09-15 11:26,yoga-studio,v0778,Google Search,form
+2026-09-15 12:23,flower-shop,v0067,Google Search,phone
+2026-09-15 13:07,music-lessons,v0298,Google Search,whatsapp
+2026-09-15 13:23,flower-shop,v0066,Google Search,form
+2026-09-15 14:26,yoga-studio,v0779,Google Maps,whatsapp
+2026-09-15 14:32,book-shop,v0508,Google Search,whatsapp
+2026-09-15 14:46,yoga-studio,v0780,Social,email
+2026-09-15 15:25,book-shop,v0508,Google Search,whatsapp
+2026-09-15 16:17,pottery-studio,v0909,Direct,whatsapp
+2026-09-15 16:27,flower-shop,v0068,Google Search,form
+2026-09-15 19:19,book-shop,v0509,Google Search,whatsapp
+2026-09-15 19:53,music-lessons,v0300,Google Search,email
+2026-09-15 20:13,book-shop,v0510,Google Maps,whatsapp
+2026-09-15 21:26,music-lessons,v0299,Direct,whatsapp
+2026-09-15 21:54,book-shop,v0511,Google Search,email
+2026-09-16 08:15,book-shop,v0515,Google Search,whatsapp
+2026-09-16 09:11,yoga-studio,v0782,Google Search,form
+2026-09-16 09:21,book-shop,v0515,Google Search,whatsapp
+2026-09-16 09:37,music-lessons,v0303,Google Search,form
+2026-09-16 09:57,book-shop,v0514,Social,whatsapp
+2026-09-16 10:06,flower-shop,v0071,Google Search,whatsapp
+2026-09-16 10:53,yoga-studio,v0781,Google Maps,whatsapp
+2026-09-16 11:40,book-shop,v0513,Google Search,whatsapp
+2026-09-16 12:06,book-shop,v0512,Social,whatsapp
+2026-09-16 13:39,flower-shop,v0070,Direct,whatsapp
+2026-09-16 13:50,yoga-studio,v0784,Google Search,email
+2026-09-16 14:49,yoga-studio,v0782,Google Search,form
+2026-09-16 17:08,music-lessons,v0301,Social,whatsapp
+2026-09-16 17:28,music-lessons,v0302,Google Search,form
+2026-09-16 19:53,yoga-studio,v0783,Social,whatsapp
+2026-09-16 20:09,flower-shop,v0069,Google Search,whatsapp
+2026-09-16 21:30,yoga-studio,v0783,Social,whatsapp
+2026-09-17 08:37,book-shop,v0516,Google Search,whatsapp
+2026-09-17 08:41,flower-shop,v0073,Google Search,form
+2026-09-17 08:42,music-lessons,v0305,Google Search,email
+2026-09-17 09:06,flower-shop,v0075,Social,form
+2026-09-17 10:03,music-lessons,v0304,Google Search,email
+2026-09-17 10:24,yoga-studio,v0788,Google Maps,whatsapp
+2026-09-17 10:34,music-lessons,v0307,Google Search,phone
+2026-09-17 10:58,yoga-studio,v0787,Google Search,whatsapp
+2026-09-17 11:30,yoga-studio,v0786,Google Search,email
+2026-09-17 11:40,music-lessons,v0305,Google Search,email
+2026-09-17 13:25,music-lessons,v0306,Social,email
+2026-09-17 14:11,flower-shop,v0074,Google Search,whatsapp
+2026-09-17 15:37,flower-shop,v0072,Direct,whatsapp
+2026-09-17 18:33,music-lessons,v0305,Google Search,email
+2026-09-17 21:08,yoga-studio,v0785,Google Search,email
+2026-09-18 08:24,book-shop,v0519,Google Maps,whatsapp
+2026-09-18 08:45,pottery-studio,v0911,Google Search,whatsapp
+2026-09-18 09:06,flower-shop,v0076,Google Search,form
+2026-09-18 12:14,pottery-studio,v0910,Direct,phone
+2026-09-18 12:50,yoga-studio,v0792,Google Search,whatsapp
+2026-09-18 13:00,yoga-studio,v0791,Google Search,whatsapp
+2026-09-18 13:43,book-shop,v0522,Google Maps,form
+2026-09-18 14:21,flower-shop,v0078,Social,whatsapp
+2026-09-18 14:34,yoga-studio,v0789,Direct,whatsapp
+2026-09-18 15:11,flower-shop,v0077,Google Search,email
+2026-09-18 15:57,music-lessons,v0310,Social,form
+2026-09-18 16:24,music-lessons,v0309,Direct,whatsapp
+2026-09-18 16:29,yoga-studio,v0790,Social,whatsapp
+2026-09-18 16:58,music-lessons,v0308,Google Search,form
+2026-09-18 17:47,book-shop,v0520,Google Search,whatsapp
+2026-09-18 18:46,book-shop,v0518,Google Search,whatsapp
+2026-09-18 20:42,music-lessons,v0310,Social,form
+2026-09-18 21:49,book-shop,v0521,Social,whatsapp
+2026-09-18 21:51,book-shop,v0517,Google Search,phone
+2026-09-19 08:41,flower-shop,v0080,Google Search,form
+2026-09-19 09:16,flower-shop,v0081,Direct,form
+2026-09-19 09:20,pottery-studio,v0912,Google Search,whatsapp
+2026-09-19 09:50,yoga-studio,v0795,Social,phone
+2026-09-19 10:21,book-shop,v0526,Google Search,whatsapp
+2026-09-19 10:23,yoga-studio,v0794,Direct,form
+2026-09-19 10:50,yoga-studio,v0794,Direct,form
+2026-09-19 11:28,flower-shop,v0083,Google Maps,whatsapp
+2026-09-19 11:57,book-shop,v0526,Google Search,whatsapp
+2026-09-19 11:57,music-lessons,v0311,Google Maps,form
+2026-09-19 11:57,yoga-studio,v0793,Google Search,whatsapp
+2026-09-19 12:26,book-shop,v0523,Google Search,phone
+2026-09-19 14:14,yoga-studio,v0796,Direct,form
+2026-09-19 14:17,flower-shop,v0082,Direct,email
+2026-09-19 14:22,flower-shop,v0080,Google Search,form
+2026-09-19 14:57,flower-shop,v0084,Google Search,whatsapp
+2026-09-19 15:03,book-shop,v0526,Google Search,whatsapp
+2026-09-19 15:36,book-shop,v0525,Social,form
+2026-09-19 18:09,music-lessons,v0313,Direct,form
+2026-09-19 19:01,book-shop,v0523,Google Search,phone
+2026-09-19 19:05,flower-shop,v0079,Google Search,whatsapp
+2026-09-19 19:40,book-shop,v0524,Direct,form
+2026-09-19 21:12,music-lessons,v0312,Direct,whatsapp
+2026-09-20 08:07,yoga-studio,v0798,Google Maps,phone
+2026-09-20 08:16,yoga-studio,v0799,Google Maps,whatsapp
+2026-09-20 08:18,flower-shop,v0086,Direct,form
+2026-09-20 08:25,pottery-studio,v0913,Google Search,whatsapp
+2026-09-20 08:46,book-shop,v0530,Direct,form
+2026-09-20 09:07,book-shop,v0528,Google Search,whatsapp
+2026-09-20 09:31,flower-shop,v0088,Direct,email
+2026-09-20 10:09,flower-shop,v0089,Google Search,form
+2026-09-20 10:29,book-shop,v0532,Google Search,email
+2026-09-20 11:04,yoga-studio,v0798,Google Maps,phone
+2026-09-20 11:08,music-lessons,v0315,Direct,whatsapp
+2026-09-20 11:22,flower-shop,v0089,Google Search,form
+2026-09-20 12:50,flower-shop,v0085,Google Search,phone
+2026-09-20 13:08,flower-shop,v0089,Google Search,form
+2026-09-20 13:11,book-shop,v0530,Direct,form
+2026-09-20 13:43,music-lessons,v0314,Google Search,whatsapp
+2026-09-20 13:50,yoga-studio,v0798,Google Maps,phone
+2026-09-20 14:08,yoga-studio,v0797,Google Search,phone
+2026-09-20 14:39,music-lessons,v0315,Direct,whatsapp
+2026-09-20 14:55,flower-shop,v0087,Google Maps,whatsapp
+2026-09-20 15:22,book-shop,v0529,Google Search,phone
+2026-09-20 15:59,book-shop,v0531,Google Search,form
+2026-09-20 16:21,book-shop,v0527,Google Search,whatsapp
+2026-09-20 17:35,yoga-studio,v0800,Social,form
+2026-09-20 17:46,flower-shop,v0088,Direct,email
+2026-09-20 17:51,flower-shop,v0087,Google Maps,whatsapp
+2026-09-20 18:51,flower-shop,v0090,Google Maps,whatsapp
+2026-09-20 20:03,yoga-studio,v0799,Google Maps,whatsapp
+2026-09-20 20:53,yoga-studio,v0797,Google Search,phone
+2026-09-20 20:56,book-shop,v0530,Direct,form
+2026-09-20 21:29,book-shop,v0533,Google Search,form
+2026-09-21 08:00,book-shop,v0535,Google Search,whatsapp
+2026-09-21 08:42,flower-shop,v0091,Google Search,phone
+2026-09-21 10:47,book-shop,v0535,Google Search,whatsapp
+2026-09-21 13:10,book-shop,v0536,Google Search,whatsapp
+2026-09-21 13:59,yoga-studio,v0801,Direct,phone
+2026-09-21 15:29,book-shop,v0534,Social,form
+2026-09-21 16:46,music-lessons,v0317,Social,whatsapp
+2026-09-21 17:35,flower-shop,v0091,Google Search,phone
+2026-09-21 18:33,flower-shop,v0092,Google Maps,whatsapp
+2026-09-21 20:48,book-shop,v0537,Social,form
+2026-09-21 21:04,book-shop,v0538,Social,form
+2026-09-21 21:48,music-lessons,v0316,Google Search,form
+2026-09-22 08:26,flower-shop,v0095,Google Search,whatsapp
+2026-09-22 09:07,flower-shop,v0095,Google Search,whatsapp
+2026-09-22 09:55,pottery-studio,v0914,Google Search,phone
+2026-09-22 09:59,book-shop,v0543,Google Search,whatsapp
+2026-09-22 10:19,flower-shop,v0095,Google Search,whatsapp
+2026-09-22 10:28,book-shop,v0539,Google Search,phone
+2026-09-22 13:35,flower-shop,v0097,Google Search,whatsapp
+2026-09-22 15:17,book-shop,v0545,Google Search,whatsapp
+2026-09-22 15:32,flower-shop,v0093,Google Search,whatsapp
+2026-09-22 15:38,music-lessons,v0318,Social,phone
+2026-09-22 15:40,book-shop,v0543,Google Search,whatsapp
+2026-09-22 15:57,book-shop,v0541,Google Search,phone
+2026-09-22 17:17,yoga-studio,v0802,Google Search,email
+2026-09-22 17:50,music-lessons,v0319,Google Maps,whatsapp
+2026-09-22 18:28,flower-shop,v0096,Google Search,form
+2026-09-22 18:40,book-shop,v0543,Google Search,whatsapp
+2026-09-22 19:34,book-shop,v0541,Google Search,phone
+2026-09-22 19:35,flower-shop,v0097,Google Search,whatsapp
+2026-09-22 19:53,book-shop,v0540,Social,form
+2026-09-22 20:17,flower-shop,v0094,Google Search,form
+2026-09-22 20:36,book-shop,v0544,Google Search,whatsapp
+2026-09-22 20:50,book-shop,v0542,Google Search,whatsapp
+2026-09-23 08:55,flower-shop,v0102,Google Search,email
+2026-09-23 09:05,flower-shop,v0104,Social,phone
+2026-09-23 11:11,music-lessons,v0322,Google Search,whatsapp
+2026-09-23 11:38,book-shop,v0549,Social,form
+2026-09-23 12:38,music-lessons,v0322,Google Search,whatsapp
+2026-09-23 13:03,flower-shop,v0100,Google Search,email
+2026-09-23 13:51,book-shop,v0547,Social,form
+2026-09-23 13:59,book-shop,v0552,Direct,form
+2026-09-23 14:25,book-shop,v0547,Social,form
+2026-09-23 15:03,book-shop,v0548,Google Maps,email
+2026-09-23 15:04,book-shop,v0551,Google Maps,whatsapp
+2026-09-23 15:22,book-shop,v0546,Google Search,form
+2026-09-23 15:22,flower-shop,v0101,Google Search,whatsapp
+2026-09-23 15:43,flower-shop,v0098,Google Search,email
+2026-09-23 16:48,flower-shop,v0100,Google Search,email
+2026-09-23 18:03,flower-shop,v0103,Google Search,whatsapp
+2026-09-23 18:56,book-shop,v0547,Social,form
+2026-09-23 19:17,book-shop,v0552,Direct,form
+2026-09-23 19:32,music-lessons,v0320,Google Search,whatsapp
+2026-09-23 19:38,book-shop,v0550,Google Maps,phone
+2026-09-23 19:50,music-lessons,v0322,Google Search,whatsapp
+2026-09-23 20:06,book-shop,v0548,Google Maps,email
+2026-09-23 21:05,yoga-studio,v0803,Social,email
+2026-09-23 21:36,flower-shop,v0099,Google Maps,email
+2026-09-23 21:46,music-lessons,v0321,Google Search,form
+2026-09-23 21:59,flower-shop,v0100,Google Search,email
+2026-09-24 08:09,book-shop,v0558,Google Search,whatsapp
+2026-09-24 08:13,book-shop,v0558,Google Search,whatsapp
+2026-09-24 08:53,flower-shop,v0110,Social,form
+2026-09-24 09:06,book-shop,v0557,Direct,form
+2026-09-24 09:20,book-shop,v0555,Google Search,whatsapp
+2026-09-24 10:43,flower-shop,v0106,Google Search,whatsapp
+2026-09-24 10:55,pottery-studio,v0915,Google Maps,form
+2026-09-24 11:24,flower-shop,v0107,Direct,form
+2026-09-24 12:16,yoga-studio,v0805,Social,form
+2026-09-24 12:29,flower-shop,v0110,Social,form
+2026-09-24 14:29,book-shop,v0554,Google Search,phone
+2026-09-24 15:36,book-shop,v0556,Direct,email
+2026-09-24 16:03,music-lessons,v0323,Google Search,whatsapp
+2026-09-24 16:09,flower-shop,v0108,Direct,form
+2026-09-24 16:36,pottery-studio,v0915,Google Maps,form
+2026-09-24 18:57,yoga-studio,v0804,Google Maps,form
+2026-09-24 19:01,flower-shop,v0105,Direct,email
+2026-09-24 20:08,flower-shop,v0110,Social,form
+2026-09-24 20:39,flower-shop,v0109,Social,phone
+2026-09-24 21:02,yoga-studio,v0805,Social,form
+2026-09-24 21:52,book-shop,v0553,Google Search,email
+2026-09-25 09:53,pottery-studio,v0917,Google Search,email
+2026-09-25 10:14,yoga-studio,v0809,Direct,whatsapp
+2026-09-25 10:30,book-shop,v0561,Google Search,form
+2026-09-25 10:43,flower-shop,v0111,Google Search,whatsapp
+2026-09-25 11:30,book-shop,v0560,Social,form
+2026-09-25 12:02,yoga-studio,v0808,Google Maps,email
+2026-09-25 13:49,music-lessons,v0326,Google Search,form
+2026-09-25 14:08,music-lessons,v0324,Social,email
+2026-09-25 14:09,yoga-studio,v0806,Google Search,phone
+2026-09-25 14:37,book-shop,v0559,Social,whatsapp
+2026-09-25 14:49,music-lessons,v0326,Google Search,form
+2026-09-25 15:02,music-lessons,v0325,Google Search,form
+2026-09-25 19:15,pottery-studio,v0916,Google Search,whatsapp
+2026-09-25 19:30,yoga-studio,v0807,Direct,whatsapp
+2026-09-25 19:43,yoga-studio,v0810,Social,whatsapp
+2026-09-26 08:35,yoga-studio,v0812,Google Search,phone
+2026-09-26 08:49,yoga-studio,v0811,Direct,phone
+2026-09-26 09:09,flower-shop,v0113,Google Search,email
+2026-09-26 09:29,flower-shop,v0116,Google Maps,form
+2026-09-26 09:49,flower-shop,v0112,Google Maps,whatsapp
+2026-09-26 09:49,flower-shop,v0115,Social,form
+2026-09-26 10:07,music-lessons,v0328,Google Search,form
+2026-09-26 10:09,pottery-studio,v0919,Google Search,whatsapp
+2026-09-26 11:08,flower-shop,v0121,Google Search,whatsapp
+2026-09-26 11:30,flower-shop,v0115,Social,form
+2026-09-26 12:12,flower-shop,v0115,Social,form
+2026-09-26 12:17,book-shop,v0562,Social,whatsapp
+2026-09-26 12:41,music-lessons,v0329,Direct,phone
+2026-09-26 13:26,flower-shop,v0117,Google Search,form
+2026-09-26 13:55,flower-shop,v0119,Google Search,whatsapp
+2026-09-26 14:00,yoga-studio,v0812,Google Search,phone
+2026-09-26 15:37,pottery-studio,v0918,Google Search,phone
+2026-09-26 16:34,music-lessons,v0327,Google Search,whatsapp
+2026-09-26 16:40,book-shop,v0563,Google Search,email
+2026-09-26 17:06,flower-shop,v0114,Direct,whatsapp
+2026-09-26 17:48,flower-shop,v0120,Direct,phone
+2026-09-26 18:16,flower-shop,v0118,Social,form
+2026-09-26 21:59,flower-shop,v0114,Direct,whatsapp
+2026-09-26 21:59,flower-shop,v0120,Direct,phone
+2026-09-27 08:34,flower-shop,v0123,Direct,phone
+2026-09-27 09:28,flower-shop,v0122,Google Search,whatsapp
+2026-09-27 12:13,book-shop,v0564,Social,email
+2026-09-27 13:01,music-lessons,v0331,Google Search,whatsapp
+2026-09-27 13:32,music-lessons,v0330,Google Search,email
+2026-09-27 16:26,book-shop,v0565,Direct,whatsapp
+2026-09-27 17:00,book-shop,v0566,Google Search,whatsapp
+2026-09-27 18:15,book-shop,v0568,Social,form
+2026-09-27 19:34,yoga-studio,v0813,Google Search,whatsapp
+2026-09-27 20:34,pottery-studio,v0920,Google Maps,whatsapp
+2026-09-27 20:43,flower-shop,v0122,Google Search,whatsapp
+2026-09-27 21:11,book-shop,v0567,Google Search,form
+2026-09-28 08:16,book-shop,v0571,Direct,phone
+2026-09-28 09:46,book-shop,v0573,Google Search,whatsapp
+2026-09-28 10:28,book-shop,v0574,Direct,whatsapp
+2026-09-28 11:16,flower-shop,v0124,Google Search,form
+2026-09-28 11:51,music-lessons,v0333,Google Search,whatsapp
+2026-09-28 14:58,music-lessons,v0333,Google Search,whatsapp
+2026-09-28 15:14,music-lessons,v0332,Social,whatsapp
+2026-09-28 16:18,book-shop,v0572,Direct,phone
+2026-09-28 16:30,book-shop,v0573,Google Search,whatsapp
+2026-09-28 16:48,music-lessons,v0335,Google Search,form
+2026-09-28 16:53,pottery-studio,v0921,Google Search,whatsapp
+2026-09-28 17:55,book-shop,v0570,Google Search,whatsapp
+2026-09-28 17:58,book-shop,v0573,Google Search,whatsapp
+2026-09-28 18:40,book-shop,v0569,Google Search,email
+2026-09-28 19:22,music-lessons,v0333,Google Search,whatsapp
+2026-09-28 19:33,book-shop,v0570,Google Search,whatsapp
+2026-09-28 19:39,music-lessons,v0334,Google Search,whatsapp
+2026-09-29 08:30,music-lessons,v0338,Direct,phone
+2026-09-29 08:34,flower-shop,v0125,Google Maps,whatsapp
+2026-09-29 08:37,book-shop,v0582,Google Search,whatsapp
+2026-09-29 09:40,book-shop,v0575,Google Search,form
+2026-09-29 09:51,music-lessons,v0340,Google Search,whatsapp
+2026-09-29 10:01,book-shop,v0578,Direct,whatsapp
+2026-09-29 10:11,music-lessons,v0340,Google Search,whatsapp
+2026-09-29 12:08,flower-shop,v0126,Google Search,phone
+2026-09-29 12:30,music-lessons,v0337,Social,phone
+2026-09-29 14:02,music-lessons,v0336,Direct,email
+2026-09-29 15:08,book-shop,v0576,Google Search,whatsapp
+2026-09-29 15:11,book-shop,v0580,Google Search,whatsapp
+2026-09-29 15:47,yoga-studio,v0814,Direct,form
+2026-09-29 15:55,flower-shop,v0125,Google Maps,whatsapp
+2026-09-29 15:56,book-shop,v0583,Social,form
+2026-09-29 16:02,music-lessons,v0339,Google Search,whatsapp
+2026-09-29 16:48,book-shop,v0579,Direct,whatsapp
+2026-09-29 17:34,book-shop,v0581,Google Search,whatsapp
+2026-09-29 18:44,flower-shop,v0127,Google Search,form
+2026-09-29 20:27,book-shop,v0577,Google Search,form
+2026-09-29 20:49,yoga-studio,v0814,Direct,form
+2026-09-29 21:30,yoga-studio,v0814,Direct,form
+2026-09-30 08:28,music-lessons,v0341,Google Search,phone
+2026-09-30 08:54,pottery-studio,v0922,Social,whatsapp
+2026-09-30 09:40,music-lessons,v0343,Google Search,whatsapp
+2026-09-30 09:57,book-shop,v0584,Google Search,form
+2026-09-30 10:07,yoga-studio,v0815,Social,whatsapp
+2026-09-30 11:07,flower-shop,v0128,Social,email
+2026-09-30 12:17,flower-shop,v0129,Social,form
+2026-09-30 13:31,music-lessons,v0342,Social,email
+2026-09-30 13:32,book-shop,v0586,Google Search,whatsapp
+2026-09-30 14:14,book-shop,v0584,Google Search,form
+2026-09-30 14:24,pottery-studio,v0923,Google Search,whatsapp
+2026-09-30 15:59,pottery-studio,v0924,Social,email
+2026-09-30 16:35,book-shop,v0585,Direct,whatsapp
+2026-09-30 16:44,flower-shop,v0130,Direct,email
+2026-09-30 18:05,music-lessons,v0343,Google Search,whatsapp
+2026-09-30 18:10,pottery-studio,v0923,Google Search,whatsapp
+2026-09-30 18:38,book-shop,v0587,Social,whatsapp
+2026-09-30 19:31,flower-shop,v0131,Google Search,form
+2026-10-01 08:58,yoga-studio,v0818,Google Search,whatsapp
+2026-10-01 09:26,yoga-studio,v0819,Google Search,form
+2026-10-01 11:22,yoga-studio,v1052,Direct,form
+2026-10-01 11:44,yoga-studio,v0816,Google Search,whatsapp
+2026-10-01 11:47,yoga-studio,v1032,Direct,form
+2026-10-01 12:31,book-shop,v0590,Direct,form
+2026-10-01 13:48,yoga-studio,v0817,Social,form
+2026-10-01 13:57,yoga-studio,v0972,Direct,form
+2026-10-01 16:00,flower-shop,v0132,Social,form
+2026-10-01 16:21,yoga-studio,v0820,Google Search,form
+2026-10-01 16:45,book-shop,v0589,Google Maps,form
+2026-10-01 16:57,book-shop,v0588,Social,email
+2026-10-01 16:59,book-shop,v0589,Google Maps,form
+2026-10-01 20:11,yoga-studio,v1002,Direct,form
+2026-10-01 20:25,yoga-studio,v1026,Direct,form
+2026-10-01 21:39,music-lessons,v0344,Google Search,whatsapp
+2026-10-02 08:11,flower-shop,v0134,Social,email
+2026-10-02 08:38,music-lessons,v0345,Google Search,form
+2026-10-02 09:37,yoga-studio,v0824,Direct,form
+2026-10-02 09:38,music-lessons,v0346,Social,whatsapp
+2026-10-02 10:00,yoga-studio,v0823,Google Search,whatsapp
+2026-10-02 11:11,music-lessons,v0346,Social,whatsapp
+2026-10-02 11:34,yoga-studio,v0821,Google Search,whatsapp
+2026-10-02 11:59,flower-shop,v0135,Google Search,email
+2026-10-02 12:04,yoga-studio,v0975,Direct,form
+2026-10-02 12:36,yoga-studio,v0822,Google Search,whatsapp
+2026-10-02 13:04,flower-shop,v0136,Google Maps,email
+2026-10-02 13:16,yoga-studio,v0821,Google Search,whatsapp
+2026-10-02 13:24,yoga-studio,v0989,Direct,form
+2026-10-02 14:34,flower-shop,v0133,Social,whatsapp
+2026-10-02 15:10,yoga-studio,v0822,Google Search,whatsapp
+2026-10-02 15:57,music-lessons,v0345,Google Search,form
+2026-10-02 16:31,book-shop,v0591,Google Search,whatsapp
+2026-10-02 16:35,yoga-studio,v0822,Google Search,whatsapp
+2026-10-02 16:47,yoga-studio,v0969,Direct,form
+2026-10-02 17:00,book-shop,v0592,Google Search,whatsapp
+2026-10-02 17:23,book-shop,v0591,Google Search,whatsapp
+2026-10-02 19:55,yoga-studio,v0998,Direct,form
+2026-10-02 20:07,music-lessons,v0346,Social,whatsapp
+2026-10-02 21:21,yoga-studio,v1035,Direct,form
+2026-10-03 09:01,book-shop,v0595,Direct,form
+2026-10-03 09:36,flower-shop,v0138,Google Search,phone
+2026-10-03 09:51,book-shop,v0596,Google Search,form
+2026-10-03 10:12,yoga-studio,v1006,Direct,form
+2026-10-03 10:27,flower-shop,v0137,Google Search,whatsapp
+2026-10-03 11:53,yoga-studio,v0987,Direct,form
+2026-10-03 11:59,yoga-studio,v1024,Direct,form
+2026-10-03 12:04,music-lessons,v0349,Google Search,phone
+2026-10-03 13:44,yoga-studio,v1014,Direct,form
+2026-10-03 13:47,book-shop,v0593,Google Search,email
+2026-10-03 13:54,yoga-studio,v0825,Google Maps,form
+2026-10-03 14:34,pottery-studio,v0925,Google Search,whatsapp
+2026-10-03 14:46,music-lessons,v0348,Google Search,email
+2026-10-03 14:52,pottery-studio,v0925,Google Search,whatsapp
+2026-10-03 16:07,book-shop,v0594,Google Search,whatsapp
+2026-10-03 16:42,flower-shop,v0138,Google Search,phone
+2026-10-03 17:31,yoga-studio,v1044,Direct,form
+2026-10-03 17:35,music-lessons,v0347,Google Search,email
+2026-10-03 18:19,pottery-studio,v0925,Google Search,whatsapp
+2026-10-03 19:21,yoga-studio,v1039,Direct,form
+2026-10-03 21:27,book-shop,v0597,Google Search,whatsapp
+2026-10-03 21:42,yoga-studio,v0826,Direct,phone
+2026-10-03 21:48,flower-shop,v0138,Google Search,phone
+2026-10-04 08:50,flower-shop,v0140,Direct,form
+2026-10-04 08:56,music-lessons,v0352,Direct,form
+2026-10-04 09:29,pottery-studio,v0926,Direct,email
+2026-10-04 10:21,pottery-studio,v0927,Google Search,email
+2026-10-04 10:23,yoga-studio,v1019,Direct,form
+2026-10-04 10:24,yoga-studio,v1036,Direct,form
+2026-10-04 10:31,music-lessons,v0350,Google Search,whatsapp
+2026-10-04 11:39,music-lessons,v0351,Google Search,phone
+2026-10-04 12:26,book-shop,v0599,Google Search,form
+2026-10-04 13:29,book-shop,v0598,Google Search,whatsapp
+2026-10-04 14:57,book-shop,v0598,Google Search,whatsapp
+2026-10-04 16:37,yoga-studio,v0829,Google Search,form
+2026-10-04 17:34,yoga-studio,v1045,Direct,form
+2026-10-04 18:06,pottery-studio,v0927,Google Search,email
+2026-10-04 18:08,yoga-studio,v0827,Social,email
+2026-10-04 18:58,yoga-studio,v0828,Google Search,phone
+2026-10-04 19:36,yoga-studio,v1038,Direct,form
+2026-10-04 21:04,flower-shop,v0141,Google Search,form
+2026-10-04 21:17,flower-shop,v0139,Google Search,phone
+2026-10-04 21:49,book-shop,v0600,Google Search,form
+2026-10-05 08:01,music-lessons,v0354,Google Search,form
+2026-10-05 10:12,flower-shop,v0147,Google Maps,whatsapp
+2026-10-05 10:36,book-shop,v0602,Google Search,whatsapp
+2026-10-05 10:39,flower-shop,v0145,Direct,email
+2026-10-05 10:50,yoga-studio,v0832,Google Search,phone
+2026-10-05 11:09,flower-shop,v0143,Google Search,phone
+2026-10-05 12:50,yoga-studio,v1017,Direct,form
+2026-10-05 13:29,book-shop,v0605,Google Search,whatsapp
+2026-10-05 13:36,music-lessons,v0354,Google Search,form
+2026-10-05 13:40,yoga-studio,v1013,Direct,form
+2026-10-05 14:15,music-lessons,v0355,Social,whatsapp
+2026-10-05 15:11,flower-shop,v0143,Google Search,phone
+2026-10-05 15:17,flower-shop,v0146,Google Search,form
+2026-10-05 15:32,book-shop,v0601,Google Search,phone
+2026-10-05 16:03,flower-shop,v0147,Google Maps,whatsapp
+2026-10-05 16:04,music-lessons,v0353,Google Search,form
+2026-10-05 16:06,flower-shop,v0145,Direct,email
+2026-10-05 16:29,flower-shop,v0144,Direct,email
+2026-10-05 16:57,pottery-studio,v0928,Google Search,whatsapp
+2026-10-05 17:00,yoga-studio,v0833,Google Search,phone
+2026-10-05 17:23,book-shop,v0604,Social,phone
+2026-10-05 17:32,book-shop,v0603,Social,whatsapp
+2026-10-05 17:41,flower-shop,v0144,Direct,email
+2026-10-05 18:38,book-shop,v0601,Google Search,phone
+2026-10-05 18:56,book-shop,v0601,Google Search,phone
+2026-10-05 19:11,flower-shop,v0142,Google Search,whatsapp
+2026-10-05 19:14,yoga-studio,v0830,Google Maps,whatsapp
+2026-10-05 19:15,flower-shop,v0145,Direct,email
+2026-10-05 19:19,music-lessons,v0356,Google Search,whatsapp
+2026-10-05 20:16,yoga-studio,v0831,Google Search,form
+2026-10-06 08:02,yoga-studio,v0834,Google Search,email
+2026-10-06 08:13,music-lessons,v0357,Google Search,whatsapp
+2026-10-06 09:13,yoga-studio,v0973,Direct,form
+2026-10-06 09:21,flower-shop,v0149,Google Search,phone
+2026-10-06 10:17,yoga-studio,v0977,Direct,form
+2026-10-06 10:25,music-lessons,v0359,Google Search,whatsapp
+2026-10-06 11:37,yoga-studio,v1020,Direct,form
+2026-10-06 12:18,yoga-studio,v0979,Direct,form
+2026-10-06 12:19,yoga-studio,v0986,Direct,form
+2026-10-06 13:32,yoga-studio,v1042,Direct,form
+2026-10-06 14:34,flower-shop,v0151,Google Maps,whatsapp
+2026-10-06 14:38,book-shop,v0606,Google Search,form
+2026-10-06 14:38,flower-shop,v0149,Google Search,phone
+2026-10-06 16:08,flower-shop,v0151,Google Maps,whatsapp
+2026-10-06 18:11,book-shop,v0606,Google Search,form
+2026-10-06 18:59,yoga-studio,v0981,Direct,form
+2026-10-06 19:11,music-lessons,v0358,Direct,whatsapp
+2026-10-06 19:33,flower-shop,v0150,Google Search,email
+2026-10-06 20:11,music-lessons,v0357,Google Search,whatsapp
+2026-10-06 20:27,flower-shop,v0148,Social,phone
+2026-10-06 20:57,flower-shop,v0148,Social,phone
+2026-10-07 08:28,yoga-studio,v0971,Direct,form
+2026-10-07 08:55,pottery-studio,v0931,Direct,whatsapp
+2026-10-07 09:00,book-shop,v0612,Google Search,whatsapp
+2026-10-07 09:04,book-shop,v0609,Social,whatsapp
+2026-10-07 09:38,yoga-studio,v0839,Direct,whatsapp
+2026-10-07 11:19,yoga-studio,v0835,Google Search,whatsapp
+2026-10-07 12:12,flower-shop,v0152,Google Search,form
+2026-10-07 12:28,pottery-studio,v0930,Direct,email
+2026-10-07 13:39,book-shop,v0610,Google Search,form
+2026-10-07 13:40,yoga-studio,v0838,Google Search,whatsapp
+2026-10-07 13:52,pottery-studio,v0930,Direct,email
+2026-10-07 13:56,book-shop,v0613,Google Maps,whatsapp
+2026-10-07 14:09,book-shop,v0611,Google Maps,whatsapp
+2026-10-07 14:13,yoga-studio,v1011,Direct,form
+2026-10-07 14:26,pottery-studio,v0930,Direct,email
+2026-10-07 14:58,yoga-studio,v1003,Direct,form
+2026-10-07 15:26,pottery-studio,v0929,Google Search,whatsapp
+2026-10-07 15:52,book-shop,v0609,Social,whatsapp
+2026-10-07 16:38,yoga-studio,v0835,Google Search,whatsapp
+2026-10-07 16:39,book-shop,v0607,Google Maps,whatsapp
+2026-10-07 16:54,flower-shop,v0157,Google Search,email
+2026-10-07 16:56,yoga-studio,v0835,Google Search,whatsapp
+2026-10-07 18:00,flower-shop,v0156,Google Search,phone
+2026-10-07 18:03,yoga-studio,v1051,Direct,form
+2026-10-07 18:10,yoga-studio,v0837,Google Maps,whatsapp
+2026-10-07 18:12,book-shop,v0608,Google Search,whatsapp
+2026-10-07 18:39,music-lessons,v0360,Google Search,whatsapp
+2026-10-07 19:10,yoga-studio,v1005,Direct,form
+2026-10-07 20:48,flower-shop,v0155,Direct,form
+2026-10-07 20:49,flower-shop,v0156,Google Search,phone
+2026-10-07 20:52,yoga-studio,v0836,Google Search,phone
+2026-10-07 21:27,pottery-studio,v0932,Google Search,whatsapp
+2026-10-07 21:36,flower-shop,v0154,Social,form
+2026-10-07 21:55,flower-shop,v0153,Google Search,whatsapp
+2026-10-08 08:18,book-shop,v0616,Social,email
+2026-10-08 08:52,flower-shop,v0163,Google Search,whatsapp
+2026-10-08 08:58,book-shop,v0614,Google Maps,email
+2026-10-08 10:14,flower-shop,v0162,Google Search,email
+2026-10-08 10:29,book-shop,v0614,Google Maps,email
+2026-10-08 11:55,book-shop,v0617,Google Search,form
+2026-10-08 14:03,music-lessons,v0362,Google Search,whatsapp
+2026-10-08 14:07,flower-shop,v0158,Social,whatsapp
+2026-10-08 14:12,music-lessons,v0362,Google Search,whatsapp
+2026-10-08 17:40,flower-shop,v0161,Google Maps,form
+2026-10-08 17:43,music-lessons,v0361,Google Maps,whatsapp
+2026-10-08 18:17,yoga-studio,v1043,Direct,form
+2026-10-08 18:21,flower-shop,v0160,Google Search,whatsapp
+2026-10-08 18:47,flower-shop,v0159,Google Maps,whatsapp
+2026-10-08 19:25,flower-shop,v0164,Google Search,whatsapp
+2026-10-08 20:13,book-shop,v0615,Google Search,email
+2026-10-08 20:33,yoga-studio,v0840,Direct,whatsapp
+2026-10-08 21:07,yoga-studio,v0840,Direct,whatsapp
+2026-10-09 08:21,yoga-studio,v1016,Direct,form
+2026-10-09 09:15,book-shop,v0618,Direct,whatsapp
+2026-10-09 09:47,book-shop,v0618,Direct,whatsapp
+2026-10-09 10:00,music-lessons,v0365,Google Search,phone
+2026-10-09 11:45,yoga-studio,v1054,Direct,form
+2026-10-09 12:04,music-lessons,v0366,Google Search,whatsapp
+2026-10-09 12:24,flower-shop,v0165,Direct,whatsapp
+2026-10-09 12:48,music-lessons,v0364,Google Search,whatsapp
+2026-10-09 12:54,book-shop,v0620,Social,whatsapp
+2026-10-09 14:00,yoga-studio,v0980,Direct,form
+2026-10-09 14:14,music-lessons,v0363,Direct,form
+2026-10-09 14:25,music-lessons,v0367,Google Search,phone
+2026-10-09 15:43,flower-shop,v0169,Google Maps,form
+2026-10-09 16:03,book-shop,v0619,Direct,form
+2026-10-09 16:12,flower-shop,v0167,Google Search,whatsapp
+2026-10-09 17:23,book-shop,v0620,Social,whatsapp
+2026-10-09 19:25,book-shop,v0621,Google Search,whatsapp
+2026-10-09 20:28,music-lessons,v0368,Google Search,form
+2026-10-09 20:38,yoga-studio,v0988,Direct,form
+2026-10-09 20:41,yoga-studio,v0968,Direct,form
+2026-10-09 20:46,flower-shop,v0166,Google Search,whatsapp
+2026-10-09 21:16,flower-shop,v0168,Direct,whatsapp
+2026-10-09 21:25,flower-shop,v0165,Direct,whatsapp
+2026-10-09 21:36,yoga-studio,v0841,Direct,email
+2026-10-09 21:57,yoga-studio,v1049,Direct,form
+2026-10-10 08:49,yoga-studio,v0976,Direct,form
+2026-10-10 08:59,book-shop,v0623,Google Search,whatsapp
+2026-10-10 09:14,book-shop,v0626,Google Search,whatsapp
+2026-10-10 09:23,yoga-studio,v0842,Google Search,whatsapp
+2026-10-10 10:22,music-lessons,v0371,Direct,form
+2026-10-10 10:23,music-lessons,v0372,Google Search,whatsapp
+2026-10-10 11:04,flower-shop,v0170,Google Search,whatsapp
+2026-10-10 11:18,yoga-studio,v0844,Social,email
+2026-10-10 11:34,book-shop,v0622,Social,whatsapp
+2026-10-10 11:36,flower-shop,v0171,Google Maps,whatsapp
+2026-10-10 11:40,yoga-studio,v0845,Google Search,form
+2026-10-10 12:27,flower-shop,v0172,Social,form
+2026-10-10 13:09,yoga-studio,v0844,Social,email
+2026-10-10 13:44,yoga-studio,v0844,Social,email
+2026-10-10 14:56,yoga-studio,v0843,Social,phone
+2026-10-10 15:04,book-shop,v0629,Google Search,whatsapp
+2026-10-10 15:11,book-shop,v0624,Social,whatsapp
+2026-10-10 15:31,pottery-studio,v0934,Social,whatsapp
+2026-10-10 16:01,music-lessons,v0370,Direct,email
+2026-10-10 16:32,book-shop,v0623,Google Search,whatsapp
+2026-10-10 17:04,book-shop,v0628,Social,whatsapp
+2026-10-10 17:36,yoga-studio,v1047,Direct,form
+2026-10-10 18:01,book-shop,v0625,Direct,email
+2026-10-10 18:07,yoga-studio,v1040,Direct,form
+2026-10-10 19:24,flower-shop,v0171,Google Maps,whatsapp
+2026-10-10 19:40,yoga-studio,v1031,Direct,form
+2026-10-10 19:50,book-shop,v0629,Google Search,whatsapp
+2026-10-10 20:00,music-lessons,v0369,Google Search,form
+2026-10-10 20:23,flower-shop,v0173,Google Search,form
+2026-10-10 20:48,yoga-studio,v0846,Google Search,whatsapp
+2026-10-10 21:09,book-shop,v0629,Google Search,whatsapp
+2026-10-10 21:12,yoga-studio,v0846,Google Search,whatsapp
+2026-10-10 21:48,book-shop,v0627,Google Search,whatsapp
+2026-10-10 21:51,pottery-studio,v0933,Google Search,phone
+2026-10-11 08:07,book-shop,v-team,Direct,form
+2026-10-11 08:24,book-shop,v-team,Direct,form
+2026-10-11 08:26,book-shop,v-team,Direct,form
+2026-10-11 08:49,book-shop,v0632,Google Search,whatsapp
+2026-10-11 08:56,flower-shop,v0176,Direct,whatsapp
+2026-10-11 09:02,book-shop,v-team,Direct,form
+2026-10-11 09:15,book-shop,v-team,Direct,form
+2026-10-11 10:03,flower-shop,v0178,Google Search,whatsapp
+2026-10-11 10:08,book-shop,v0633,Direct,whatsapp
+2026-10-11 11:04,flower-shop,v0174,Google Search,whatsapp
+2026-10-11 11:29,book-shop,v-team,Direct,form
+2026-10-11 11:37,yoga-studio,v1029,Direct,form
+2026-10-11 12:32,yoga-studio,v0848,Google Search,phone
+2026-10-11 13:14,yoga-studio,v0992,Direct,form
+2026-10-11 13:15,flower-shop,v0175,Direct,email
+2026-10-11 13:49,book-shop,v0630,Google Search,whatsapp
+2026-10-11 14:06,book-shop,v-team,Direct,form
+2026-10-11 14:36,yoga-studio,v0847,Google Search,email
+2026-10-11 15:41,book-shop,v0631,Google Search,form
+2026-10-11 15:55,yoga-studio,v0850,Google Maps,phone
+2026-10-11 16:15,music-lessons,v0373,Google Search,whatsapp
+2026-10-11 16:28,book-shop,v-team,Direct,form
+2026-10-11 17:51,book-shop,v0634,Google Search,email
+2026-10-11 17:55,book-shop,v-team,Direct,form
+2026-10-11 18:11,yoga-studio,v1000,Direct,form
+2026-10-11 18:40,yoga-studio,v0849,Direct,email
+2026-10-11 18:45,book-shop,v-team,Direct,form
+2026-10-11 19:07,book-shop,v-team,Direct,form
+2026-10-11 19:21,flower-shop,v0177,Google Search,form
+2026-10-11 20:17,pottery-studio,v0935,Direct,form
+2026-10-11 20:53,book-shop,v-team,Direct,form
+2026-10-11 21:46,book-shop,v-team,Direct,form
+2026-10-11 21:53,book-shop,v-team,Direct,form
+2026-10-12 08:00,music-lessons,v0374,Google Search,whatsapp
+2026-10-12 08:05,book-shop,v0638,Google Maps,whatsapp
+2026-10-12 08:20,book-shop,v0635,Google Maps,phone
+2026-10-12 09:17,book-shop,v0639,Google Search,form
+2026-10-12 09:45,flower-shop,v0180,Google Maps,whatsapp
+2026-10-12 10:20,music-lessons,v0375,Google Search,whatsapp
+2026-10-12 10:23,pottery-studio,v0936,Google Search,whatsapp
+2026-10-12 10:23,yoga-studio,v0983,Direct,form
+2026-10-12 10:32,music-lessons,v0375,Google Search,whatsapp
+2026-10-12 10:38,music-lessons,v0374,Google Search,whatsapp
+2026-10-12 11:08,book-shop,v0638,Google Maps,whatsapp
+2026-10-12 11:30,book-shop,v0637,Google Search,form
+2026-10-12 11:52,flower-shop,v0183,Google Search,whatsapp
+2026-10-12 12:56,music-lessons,v0377,Google Maps,whatsapp
+2026-10-12 13:04,book-shop,v0639,Google Search,form
+2026-10-12 13:04,yoga-studio,v0851,Direct,whatsapp
+2026-10-12 13:27,book-shop,v0638,Google Maps,whatsapp
+2026-10-12 15:14,book-shop,v0641,Google Search,whatsapp
+2026-10-12 16:37,book-shop,v0636,Google Search,whatsapp
+2026-10-12 16:54,music-lessons,v0375,Google Search,whatsapp
+2026-10-12 17:39,yoga-studio,v1027,Direct,form
+2026-10-12 17:43,music-lessons,v0376,Social,form
+2026-10-12 17:59,flower-shop,v0182,Google Search,whatsapp
+2026-10-12 18:13,flower-shop,v0181,Google Maps,phone
+2026-10-12 19:19,music-lessons,v0378,Google Search,whatsapp
+2026-10-12 21:43,flower-shop,v0179,Direct,whatsapp
+2026-10-12 21:58,book-shop,v0640,Google Search,whatsapp
+2026-10-13 08:03,yoga-studio,v0854,Google Search,form
+2026-10-13 08:09,music-lessons,v0380,Direct,whatsapp
+2026-10-13 11:25,flower-shop,v0185,Google Search,whatsapp
+2026-10-13 12:02,flower-shop,v0188,Google Search,whatsapp
+2026-10-13 12:15,flower-shop,v0184,Google Search,form
+2026-10-13 12:37,yoga-studio,v0853,Social,whatsapp
+2026-10-13 12:39,flower-shop,v0187,Direct,whatsapp
+2026-10-13 14:47,book-shop,v0645,Google Search,whatsapp
+2026-10-13 15:12,flower-shop,v0184,Google Search,form
+2026-10-13 15:44,flower-shop,v0186,Google Search,form
+2026-10-13 16:37,yoga-studio,v0852,Google Search,whatsapp
+2026-10-13 16:57,book-shop,v0642,Google Search,email
+2026-10-13 17:02,book-shop,v0644,Social,whatsapp
+2026-10-13 17:06,yoga-studio,v0852,Google Search,whatsapp
+2026-10-13 17:33,yoga-studio,v0852,Google Search,whatsapp
+2026-10-13 17:42,yoga-studio,v1046,Direct,form
+2026-10-13 17:48,book-shop,v0643,Google Maps,whatsapp
+2026-10-13 21:40,music-lessons,v0379,Google Search,phone
+2026-10-14 08:36,music-lessons,v0382,Google Search,whatsapp
+2026-10-14 08:41,book-shop,v0649,Direct,email
+2026-10-14 09:08,book-shop,v0650,Google Maps,email
+2026-10-14 09:47,book-shop,v0646,Google Search,email
+2026-10-14 10:17,music-lessons,v0381,Google Maps,email
+2026-10-14 10:33,book-shop,v0648,Google Search,email
+2026-10-14 11:35,yoga-studio,v0995,Direct,form
+2026-10-14 12:34,flower-shop,v0189,Direct,form
+2026-10-14 12:43,book-shop,v0647,Social,whatsapp
+2026-10-14 12:48,book-shop,v0648,Google Search,email
+2026-10-14 12:49,yoga-studio,v0856,Google Search,whatsapp
+2026-10-14 13:14,yoga-studio,v1048,Direct,form
+2026-10-14 14:00,book-shop,v0648,Google Search,email
+2026-10-14 14:03,yoga-studio,v0855,Direct,email
+2026-10-14 14:16,yoga-studio,v0858,Google Search,phone
+2026-10-14 14:42,yoga-studio,v0994,Direct,form
+2026-10-14 15:07,yoga-studio,v0857,Direct,phone
+2026-10-14 16:09,book-shop,v0647,Social,whatsapp
+2026-10-14 16:32,book-shop,v0647,Social,whatsapp
+2026-10-14 17:44,pottery-studio,v0937,Google Maps,whatsapp
+2026-10-14 17:59,flower-shop,v0190,Google Search,whatsapp
+2026-10-14 18:19,yoga-studio,v1018,Direct,form
+2026-10-15 08:30,yoga-studio,v0993,Direct,form
+2026-10-15 08:57,yoga-studio,v1009,Direct,form
+2026-10-15 09:06,yoga-studio,v1053,Direct,form
+2026-10-15 09:40,pottery-studio,v0939,Google Maps,whatsapp
+2026-10-15 09:51,flower-shop,v0192,Google Search,whatsapp
+2026-10-15 11:28,music-lessons,v0383,Direct,whatsapp
+2026-10-15 11:49,book-shop,v0651,Social,whatsapp
+2026-10-15 12:20,book-shop,v0656,Google Search,whatsapp
+2026-10-15 12:31,pottery-studio,v0938,Direct,whatsapp
+2026-10-15 13:56,flower-shop,v0191,Google Search,email
+2026-10-15 14:29,yoga-studio,v0970,Direct,form
+2026-10-15 14:47,flower-shop,v0194,Google Search,email
+2026-10-15 15:32,yoga-studio,v1030,Direct,form
+2026-10-15 16:01,book-shop,v0655,Google Search,email
+2026-10-15 16:41,book-shop,v0653,Google Search,form
+2026-10-15 16:50,flower-shop,v0193,Google Search,email
+2026-10-15 18:16,book-shop,v0652,Google Search,form
+2026-10-15 18:51,book-shop,v0654,Google Search,form
+2026-10-16 08:14,yoga-studio,v1004,Direct,form
+2026-10-16 08:15,yoga-studio,v0860,Social,whatsapp
+2026-10-16 09:11,music-lessons,v0384,Google Search,phone
+2026-10-16 09:42,yoga-studio,v0996,Direct,form
+2026-10-16 09:54,book-shop,v0664,Google Search,email
+2026-10-16 10:24,music-lessons,v0388,Social,whatsapp
+2026-10-16 10:51,book-shop,v0657,Google Search,form
+2026-10-16 12:08,flower-shop,v0195,Google Maps,whatsapp
+2026-10-16 12:09,book-shop,v0662,Social,form
+2026-10-16 13:11,yoga-studio,v0859,Social,email
+2026-10-16 13:33,flower-shop,v0195,Google Maps,whatsapp
+2026-10-16 13:45,book-shop,v0661,Google Search,whatsapp
+2026-10-16 15:13,book-shop,v0658,Direct,whatsapp
+2026-10-16 15:32,yoga-studio,v0863,Google Search,form
+2026-10-16 15:41,book-shop,v0657,Google Search,form
+2026-10-16 15:57,yoga-studio,v0861,Social,form
+2026-10-16 16:01,music-lessons,v0386,Google Search,whatsapp
+2026-10-16 17:09,flower-shop,v0196,Google Search,email
+2026-10-16 17:53,book-shop,v0660,Google Search,email
+2026-10-16 18:02,pottery-studio,v0941,Google Search,phone
+2026-10-16 18:19,yoga-studio,v0982,Direct,form
+2026-10-16 18:32,yoga-studio,v0862,Google Search,form
+2026-10-16 18:39,book-shop,v0663,Google Search,whatsapp
+2026-10-16 18:39,music-lessons,v0387,Google Search,whatsapp
+2026-10-16 20:08,music-lessons,v0385,Google Search,whatsapp
+2026-10-16 20:14,music-lessons,v0389,Google Search,phone
+2026-10-16 20:30,pottery-studio,v0943,Google Search,phone
+2026-10-16 20:32,pottery-studio,v0941,Google Search,phone
+2026-10-16 20:41,yoga-studio,v1025,Direct,form
+2026-10-16 21:04,pottery-studio,v0942,Google Search,email
+2026-10-16 21:10,book-shop,v0659,Google Search,whatsapp
+2026-10-16 21:32,music-lessons,v0390,Google Search,whatsapp
+2026-10-16 21:32,yoga-studio,v1012,Direct,form
+2026-10-16 21:47,pottery-studio,v0940,Direct,phone
+2026-10-17 08:35,yoga-studio,v0991,Direct,form
+2026-10-17 09:49,yoga-studio,v0866,Google Search,form
+2026-10-17 11:17,music-lessons,v0391,Direct,email
+2026-10-17 11:36,music-lessons,v0392,Google Search,whatsapp
+2026-10-17 11:38,yoga-studio,v0865,Google Search,whatsapp
+2026-10-17 11:48,book-shop,v0667,Google Search,whatsapp
+2026-10-17 12:03,yoga-studio,v0864,Google Search,phone
+2026-10-17 13:16,book-shop,v0668,Google Search,phone
+2026-10-17 13:18,flower-shop,v0198,Google Search,whatsapp
+2026-10-17 15:10,flower-shop,v0199,Social,phone
+2026-10-17 15:32,book-shop,v0669,Social,phone
+2026-10-17 16:41,flower-shop,v0199,Social,phone
+2026-10-17 17:47,flower-shop,v0197,Google Search,whatsapp
+2026-10-17 18:11,yoga-studio,v0985,Direct,form
+2026-10-17 18:54,pottery-studio,v0944,Google Search,email
+2026-10-17 20:38,book-shop,v0665,Google Search,whatsapp
+2026-10-17 22:00,book-shop,v0666,Google Search,whatsapp
+2026-10-18 08:36,yoga-studio,v0868,Google Search,email
+2026-10-18 08:55,flower-shop,v0205,Social,email
+2026-10-18 09:04,flower-shop,v0204,Direct,form
+2026-10-18 09:08,music-lessons,v0395,Direct,email
+2026-10-18 09:42,flower-shop,v0203,Google Search,form
+2026-10-18 10:32,book-shop,v0676,Direct,whatsapp
+2026-10-18 10:43,pottery-studio,v0945,Google Maps,form
+2026-10-18 10:43,yoga-studio,v1010,Direct,form
+2026-10-18 10:48,book-shop,v0674,Google Search,form
+2026-10-18 11:08,yoga-studio,v0999,Direct,form
+2026-10-18 11:16,flower-shop,v0204,Direct,form
+2026-10-18 12:33,yoga-studio,v0978,Direct,form
+2026-10-18 12:47,yoga-studio,v0990,Direct,form
+2026-10-18 13:57,flower-shop,v0204,Direct,form
+2026-10-18 14:11,music-lessons,v0394,Google Search,form
+2026-10-18 15:04,pottery-studio,v0946,Google Search,whatsapp
+2026-10-18 15:30,flower-shop,v0205,Social,email
+2026-10-18 15:31,book-shop,v0675,Google Maps,form
+2026-10-18 16:37,yoga-studio,v0867,Google Search,form
+2026-10-18 16:41,book-shop,v0672,Google Search,whatsapp
+2026-10-18 16:46,music-lessons,v0393,Direct,whatsapp
+2026-10-18 16:48,book-shop,v0670,Google Search,form
+2026-10-18 16:52,book-shop,v0673,Direct,whatsapp
+2026-10-18 17:27,book-shop,v0671,Direct,email
+2026-10-18 17:42,yoga-studio,v0984,Direct,form
+2026-10-18 18:35,flower-shop,v0205,Social,email
+2026-10-18 18:46,flower-shop,v0200,Direct,whatsapp
+2026-10-18 19:47,flower-shop,v0201,Google Search,form
+2026-10-18 19:58,book-shop,v0671,Direct,email
+2026-10-18 21:07,flower-shop,v0202,Google Search,whatsapp
+2026-10-18 21:23,yoga-studio,v1008,Direct,form
+2026-10-19 08:38,music-lessons,v0396,Google Search,email
+2026-10-19 08:49,book-shop,v0680,Google Search,whatsapp
+2026-10-19 09:07,flower-shop,v0207,Google Search,whatsapp
+2026-10-19 09:13,book-shop,v0682,Google Search,whatsapp
+2026-10-19 09:57,book-shop,v0681,Google Search,phone
+2026-10-19 10:21,yoga-studio,v1007,Direct,form
+2026-10-19 10:23,yoga-studio,v0870,Google Search,whatsapp
+2026-10-19 10:26,book-shop,v0678,Direct,whatsapp
+2026-10-19 11:25,yoga-studio,v0869,Direct,whatsapp
+2026-10-19 12:18,flower-shop,v0206,Social,whatsapp
+2026-10-19 13:28,book-shop,v0680,Google Search,whatsapp
+2026-10-19 14:18,book-shop,v0682,Google Search,whatsapp
+2026-10-19 14:27,book-shop,v0677,Google Search,form
+2026-10-19 14:49,yoga-studio,v1034,Direct,form
+2026-10-19 17:12,book-shop,v0678,Direct,whatsapp
+2026-10-19 18:48,yoga-studio,v0967,Direct,form
+2026-10-19 19:09,book-shop,v0682,Google Search,whatsapp
+2026-10-19 19:56,music-lessons,v0398,Google Maps,phone
+2026-10-19 20:00,book-shop,v0680,Google Search,whatsapp
+2026-10-19 20:14,yoga-studio,v1023,Direct,form
+2026-10-19 20:27,book-shop,v0678,Direct,whatsapp
+2026-10-19 20:48,music-lessons,v0397,Direct,whatsapp
+2026-10-19 21:05,yoga-studio,v1021,Direct,form
+2026-10-19 21:10,book-shop,v0679,Google Search,form
+2026-10-20 10:43,flower-shop,v0209,Google Search,form
+2026-10-20 11:21,flower-shop,v0208,Social,whatsapp
+2026-10-20 12:25,music-lessons,v0399,Google Search,form
+2026-10-20 12:26,yoga-studio,v1028,Direct,form
+2026-10-20 12:36,flower-shop,v0211,Social,phone
+2026-10-20 13:08,yoga-studio,v0872,Social,form
+2026-10-20 14:16,flower-shop,v0209,Google Search,form
+2026-10-20 14:16,flower-shop,v0210,Direct,whatsapp
+2026-10-20 15:54,book-shop,v0685,Google Search,whatsapp
+2026-10-20 16:44,yoga-studio,v0871,Direct,phone
+2026-10-20 17:04,yoga-studio,v1041,Direct,form
+2026-10-20 17:18,book-shop,v0683,Social,phone
+2026-10-20 17:50,pottery-studio,v0947,Google Search,form
+2026-10-20 18:01,flower-shop,v0210,Direct,whatsapp
+2026-10-20 19:19,yoga-studio,v1033,Direct,form
+2026-10-20 19:26,book-shop,v0684,Google Search,whatsapp
+2026-10-20 19:30,yoga-studio,v1022,Direct,form
+2026-10-20 19:49,book-shop,v0686,Social,form
+2026-10-20 20:07,flower-shop,v0212,Direct,whatsapp
+2026-10-21 08:32,yoga-studio,v0997,Direct,form
+2026-10-21 08:40,yoga-studio,v1001,Direct,form
+2026-10-21 09:16,book-shop,v0687,Social,email
+2026-10-21 10:00,yoga-studio,v1037,Direct,form
+2026-10-21 10:15,pottery-studio,v0948,Google Maps,whatsapp
+2026-10-21 10:59,book-shop,v0689,Google Search,whatsapp
+2026-10-21 11:02,yoga-studio,v1015,Direct,form
+2026-10-21 11:53,music-lessons,v0401,Social,email
+2026-10-21 12:46,yoga-studio,v1050,Direct,form
+2026-10-21 13:04,flower-shop,v0213,Direct,whatsapp
+2026-10-21 13:34,music-lessons,v0401,Social,email
+2026-10-21 14:00,flower-shop,v0216,Direct,whatsapp
+2026-10-21 14:04,flower-shop,v0214,Google Search,form
+2026-10-21 14:50,flower-shop,v0216,Direct,whatsapp
+2026-10-21 15:05,yoga-studio,v0974,Direct,form
+2026-10-21 16:45,pottery-studio,v0948,Google Maps,whatsapp
+2026-10-21 16:46,book-shop,v0688,Direct,whatsapp
+2026-10-21 17:00,yoga-studio,v0873,Google Search,phone
+2026-10-21 18:30,music-lessons,v0400,Google Search,form
+2026-10-21 18:43,flower-shop,v0216,Direct,whatsapp
+2026-10-21 18:51,music-lessons,v0402,Google Search,form
+2026-10-21 19:19,flower-shop,v0215,Google Search,whatsapp
+2026-10-21 19:47,pottery-studio,v0948,Google Maps,whatsapp
+2026-10-22 08:29,pottery-studio,v0966,Social,whatsapp
+2026-10-22 08:40,book-shop,v0693,Google Search,whatsapp
+2026-10-22 08:43,pottery-studio,v0965,Social,whatsapp
+2026-10-22 08:44,book-shop,v0690,Google Search,email
+2026-10-22 09:02,pottery-studio,v0965,Social,whatsapp
+2026-10-22 09:08,pottery-studio,v0966,Social,whatsapp
+2026-10-22 09:28,flower-shop,v0218,Google Search,form
+2026-10-22 10:08,pottery-studio,v0966,Social,whatsapp
+2026-10-22 10:29,book-shop,v0691,Social,whatsapp
+2026-10-22 10:56,music-lessons,v0404,Google Search,whatsapp
+2026-10-22 11:06,pottery-studio,v0965,Social,whatsapp
+2026-10-22 11:07,book-shop,v0695,Google Search,whatsapp
+2026-10-22 11:09,yoga-studio,v0874,Google Search,form
+2026-10-22 11:16,pottery-studio,v0965,Social,whatsapp
+2026-10-22 11:20,pottery-studio,v0965,Social,whatsapp
+2026-10-22 11:57,pottery-studio,v0966,Social,whatsapp
+2026-10-22 11:59,pottery-studio,v0966,Social,whatsapp
+2026-10-22 12:00,pottery-studio,v0966,Social,whatsapp
+2026-10-22 12:05,pottery-studio,v0965,Social,whatsapp
+2026-10-22 12:23,pottery-studio,v0966,Social,whatsapp
+2026-10-22 12:25,pottery-studio,v0965,Social,whatsapp
+2026-10-22 12:41,pottery-studio,v0966,Social,whatsapp
+2026-10-22 13:10,pottery-studio,v0965,Social,whatsapp
+2026-10-22 13:14,music-lessons,v0403,Social,whatsapp
+2026-10-22 13:36,pottery-studio,v0965,Social,whatsapp
+2026-10-22 13:36,pottery-studio,v0966,Social,whatsapp
+2026-10-22 13:38,book-shop,v0694,Social,whatsapp
+2026-10-22 13:44,pottery-studio,v0949,Direct,email
+2026-10-22 13:44,pottery-studio,v0966,Social,whatsapp
+2026-10-22 13:48,pottery-studio,v0965,Social,whatsapp
+2026-10-22 13:53,music-lessons,v0404,Google Search,whatsapp
+2026-10-22 14:01,pottery-studio,v0965,Social,whatsapp
+2026-10-22 14:15,pottery-studio,v0965,Social,whatsapp
+2026-10-22 14:35,pottery-studio,v0950,Social,whatsapp
+2026-10-22 14:49,pottery-studio,v0965,Social,whatsapp
+2026-10-22 15:20,pottery-studio,v0966,Social,whatsapp
+2026-10-22 15:22,book-shop,v0690,Google Search,email
+2026-10-22 16:10,pottery-studio,v0965,Social,whatsapp
+2026-10-22 16:50,pottery-studio,v0965,Social,whatsapp
+2026-10-22 16:54,yoga-studio,v0875,Google Maps,form
+2026-10-22 17:25,pottery-studio,v0965,Social,whatsapp
+2026-10-22 17:25,pottery-studio,v0966,Social,whatsapp
+2026-10-22 17:55,pottery-studio,v0966,Social,whatsapp
+2026-10-22 17:59,flower-shop,v0217,Social,phone
+2026-10-22 18:21,flower-shop,v0217,Social,phone
+2026-10-22 18:49,pottery-studio,v0965,Social,whatsapp
+2026-10-22 19:08,music-lessons,v0405,Google Maps,phone
+2026-10-22 19:12,book-shop,v0696,Google Search,whatsapp
+2026-10-22 19:25,pottery-studio,v0966,Social,whatsapp
+2026-10-22 19:33,pottery-studio,v0966,Social,whatsapp
+2026-10-22 19:54,pottery-studio,v0965,Social,whatsapp
+2026-10-22 20:10,pottery-studio,v0965,Social,whatsapp
+2026-10-22 20:40,pottery-studio,v0949,Direct,email
+2026-10-22 20:46,pottery-studio,v0966,Social,whatsapp
+2026-10-22 20:54,pottery-studio,v0966,Social,whatsapp
+2026-10-22 20:59,pottery-studio,v0965,Social,whatsapp
+2026-10-22 21:00,pottery-studio,v0965,Social,whatsapp
+2026-10-22 21:03,book-shop,v0696,Google Search,whatsapp
+2026-10-22 21:04,pottery-studio,v0965,Social,whatsapp
+2026-10-22 21:11,pottery-studio,v0966,Social,whatsapp
+2026-10-22 21:28,pottery-studio,v0965,Social,whatsapp
+2026-10-22 21:40,book-shop,v0692,Google Search,phone
+2026-10-23 08:26,music-lessons,v0406,Google Search,form
+2026-10-23 09:55,book-shop,v0703,Google Search,phone
+2026-10-23 10:45,pottery-studio,v0951,Google Search,whatsapp
+2026-10-23 11:28,book-shop,v0702,Google Search,email
+2026-10-23 11:52,music-lessons,v0406,Google Search,form
+2026-10-23 12:03,book-shop,v0698,Social,whatsapp
+2026-10-23 12:35,book-shop,v0699,Google Search,form
+2026-10-23 13:01,book-shop,v0700,Social,email
+2026-10-23 14:22,book-shop,v0697,Google Search,whatsapp
+2026-10-23 14:23,book-shop,v0698,Social,whatsapp
+2026-10-23 14:25,book-shop,v0702,Google Search,email
+2026-10-23 15:12,pottery-studio,v0951,Google Search,whatsapp
+2026-10-23 15:14,flower-shop,v0220,Direct,whatsapp
+2026-10-23 15:22,music-lessons,v0410,Google Maps,whatsapp
+2026-10-23 16:08,music-lessons,v0407,Social,email
+2026-10-23 16:15,music-lessons,v0408,Direct,form
+2026-10-23 16:18,flower-shop,v0219,Direct,whatsapp
+2026-10-23 16:47,music-lessons,v0411,Google Maps,whatsapp
+2026-10-23 17:15,music-lessons,v0409,Google Maps,whatsapp
+2026-10-23 17:21,flower-shop,v0220,Direct,whatsapp
+2026-10-23 17:50,book-shop,v0700,Social,email
+2026-10-23 18:30,book-shop,v0699,Google Search,form
+2026-10-23 19:57,pottery-studio,v0951,Google Search,whatsapp
+2026-10-23 20:01,yoga-studio,v0876,Social,email
+2026-10-23 20:06,book-shop,v0704,Direct,email
+2026-10-23 21:08,book-shop,v0701,Google Search,form
+2026-10-24 08:17,book-shop,v0705,Direct,whatsapp
+2026-10-24 09:01,flower-shop,v0221,Google Search,whatsapp
+2026-10-24 09:24,book-shop,v0708,Google Search,whatsapp
+2026-10-24 09:25,flower-shop,v0223,Google Search,form
+2026-10-24 13:03,flower-shop,v0225,Google Search,form
+2026-10-24 14:16,flower-shop,v0225,Google Search,form
+2026-10-24 14:55,book-shop,v0707,Social,whatsapp
+2026-10-24 14:59,book-shop,v0706,Direct,whatsapp
+2026-10-24 15:35,flower-shop,v0222,Google Search,form
+2026-10-24 17:54,yoga-studio,v0877,Google Search,whatsapp
+2026-10-24 19:56,flower-shop,v0224,Google Search,email
+2026-10-25 08:02,flower-shop,v0228,Google Search,whatsapp
+2026-10-25 10:10,book-shop,v0709,Google Search,whatsapp
+2026-10-25 10:27,book-shop,v0715,Google Search,whatsapp
+2026-10-25 10:49,book-shop,v0714,Google Maps,whatsapp
+2026-10-25 11:01,pottery-studio,v0953,Google Search,whatsapp
+2026-10-25 11:07,book-shop,v0712,Google Search,email
+2026-10-25 11:08,yoga-studio,v0879,Google Search,form
+2026-10-25 11:40,music-lessons,v0412,Google Search,form
+2026-10-25 11:59,music-lessons,v0413,Google Search,phone
+2026-10-25 14:51,flower-shop,v0227,Direct,whatsapp
+2026-10-25 14:52,flower-shop,v0226,Direct,email
+2026-10-25 16:01,book-shop,v0713,Google Search,form
+2026-10-25 16:43,music-lessons,v0412,Google Search,form
+2026-10-25 16:49,book-shop,v0715,Google Search,whatsapp
+2026-10-25 17:27,yoga-studio,v0878,Google Search,email
+2026-10-25 18:10,book-shop,v0710,Social,phone
+2026-10-25 18:15,book-shop,v0712,Google Search,email
+2026-10-25 18:16,pottery-studio,v0952,Google Search,whatsapp
+2026-10-25 20:02,flower-shop,v0226,Direct,email
+2026-10-25 20:08,book-shop,v0711,Google Search,whatsapp
+2026-10-25 20:46,music-lessons,v0414,Google Search,whatsapp
+2026-10-26 08:38,book-shop,v0717,Direct,whatsapp
+2026-10-26 09:04,flower-shop,v0229,Google Search,phone
+2026-10-26 09:11,music-lessons,v0416,Google Maps,whatsapp
+2026-10-26 09:29,pottery-studio,v0954,Google Search,whatsapp
+2026-10-26 11:13,flower-shop,v0232,Social,email
+2026-10-26 15:14,music-lessons,v0415,Google Search,email
+2026-10-26 15:29,flower-shop,v0229,Google Search,phone
+2026-10-26 16:00,flower-shop,v0230,Social,phone
+2026-10-26 16:13,yoga-studio,v0880,Google Maps,email
+2026-10-26 17:21,book-shop,v0716,Google Search,email
+2026-10-26 17:44,flower-shop,v0231,Direct,email
+2026-10-26 18:34,pottery-studio,v0956,Google Search,form
+2026-10-26 19:10,pottery-studio,v0955,Google Search,whatsapp
+2026-10-26 19:24,yoga-studio,v0880,Google Maps,email
+2026-10-26 19:26,pottery-studio,v0957,Google Search,phone
+2026-10-27 08:18,pottery-studio,v0959,Google Search,email
+2026-10-27 09:14,book-shop,v0719,Google Search,whatsapp
+2026-10-27 09:57,flower-shop,v0233,Google Search,email
+2026-10-27 12:04,book-shop,v0720,Social,email
+2026-10-27 12:24,yoga-studio,v0881,Direct,whatsapp
+2026-10-27 14:02,music-lessons,v0418,Direct,form
+2026-10-27 14:18,yoga-studio,v0884,Google Search,phone
+2026-10-27 15:06,yoga-studio,v0883,Google Search,form
+2026-10-27 15:07,music-lessons,v0417,Direct,whatsapp
+2026-10-27 15:17,yoga-studio,v0882,Google Search,whatsapp
+2026-10-27 16:43,book-shop,v0719,Google Search,whatsapp
+2026-10-27 18:41,flower-shop,v0233,Google Search,email
+2026-10-27 18:53,yoga-studio,v0885,Google Search,whatsapp
+2026-10-27 19:09,pottery-studio,v0958,Google Search,whatsapp
+2026-10-27 21:00,book-shop,v0718,Google Maps,whatsapp
+2026-10-27 21:12,book-shop,v0721,Google Search,email
+2026-10-27 21:57,yoga-studio,v0883,Google Search,form
+2026-10-28 08:21,book-shop,v0723,Google Search,whatsapp
+2026-10-28 08:42,pottery-studio,v0960,Google Search,phone
+2026-10-28 08:44,flower-shop,v0237,Google Search,phone
+2026-10-28 08:57,yoga-studio,v0891,Google Search,form
+2026-10-28 09:01,yoga-studio,v0889,Google Search,form
+2026-10-28 10:33,flower-shop,v0239,Google Search,whatsapp
+2026-10-28 10:37,yoga-studio,v0887,Google Search,email
+2026-10-28 11:09,flower-shop,v0239,Google Search,whatsapp
+2026-10-28 11:16,flower-shop,v0234,Social,whatsapp
+2026-10-28 11:26,flower-shop,v0236,Google Search,form
+2026-10-28 12:10,yoga-studio,v0890,Google Search,form
+2026-10-28 12:16,pottery-studio,v0961,Google Search,whatsapp
+2026-10-28 14:16,yoga-studio,v0886,Direct,whatsapp
+2026-10-28 14:21,flower-shop,v0235,Social,whatsapp
+2026-10-28 14:35,pottery-studio,v0960,Google Search,phone
+2026-10-28 15:26,yoga-studio,v0888,Google Search,phone
+2026-10-28 16:20,flower-shop,v0237,Google Search,phone
+2026-10-28 16:51,book-shop,v0722,Google Maps,email
+2026-10-28 19:50,flower-shop,v0238,Google Maps,whatsapp
+2026-10-28 20:06,yoga-studio,v0892,Direct,whatsapp
+2026-10-28 20:09,music-lessons,v0419,Social,whatsapp
+2026-10-28 20:19,flower-shop,v0237,Google Search,phone
+2026-10-29 08:32,flower-shop,v0240,Google Search,whatsapp
+2026-10-29 08:40,yoga-studio,v0893,Direct,phone
+2026-10-29 09:49,music-lessons,v0424,Google Search,phone
+2026-10-29 09:59,book-shop,v0728,Google Maps,whatsapp
+2026-10-29 10:31,yoga-studio,v0894,Direct,form
+2026-10-29 10:35,pottery-studio,v0964,Social,whatsapp
+2026-10-29 11:47,pottery-studio,v0963,Google Search,whatsapp
+2026-10-29 12:28,yoga-studio,v0895,Direct,email
+2026-10-29 13:12,yoga-studio,v0893,Direct,phone
+2026-10-29 13:18,music-lessons,v0423,Google Search,phone
+2026-10-29 13:30,music-lessons,v0420,Social,form
+2026-10-29 14:41,flower-shop,v0241,Google Search,form
+2026-10-29 15:03,pottery-studio,v0962,Google Search,email
+2026-10-29 15:58,book-shop,v0724,Google Search,form
+2026-10-29 15:58,flower-shop,v0242,Direct,whatsapp
+2026-10-29 16:08,music-lessons,v0421,Google Search,form
+2026-10-29 17:11,music-lessons,v0422,Social,whatsapp
+2026-10-29 17:54,yoga-studio,v0893,Direct,phone
+2026-10-29 18:43,music-lessons,v0422,Social,whatsapp
+2026-10-29 19:20,book-shop,v0725,Google Search,whatsapp
+2026-10-29 19:47,book-shop,v0727,Social,form
+2026-10-29 20:24,flower-shop,v0242,Direct,whatsapp
+2026-10-29 21:47,book-shop,v0726,Google Search,whatsapp
+2026-10-30 08:39,music-lessons,v0426,Google Search,whatsapp
+2026-10-30 10:14,book-shop,v0732,Social,email
+2026-10-30 11:59,yoga-studio,v0896,Google Search,email
+2026-10-30 12:59,book-shop,v0730,Google Search,email
+2026-10-30 13:33,book-shop,v0732,Social,email
+2026-10-30 14:08,book-shop,v0733,Social,form
+2026-10-30 14:16,flower-shop,v0245,Google Search,whatsapp
+2026-10-30 15:16,flower-shop,v0244,Direct,form
+2026-10-30 15:36,music-lessons,v0428,Social,whatsapp
+2026-10-30 15:46,book-shop,v0732,Social,email
+2026-10-30 16:13,flower-shop,v0245,Google Search,whatsapp
+2026-10-30 16:35,flower-shop,v0245,Google Search,whatsapp
+2026-10-30 17:58,flower-shop,v0243,Google Maps,whatsapp
+2026-10-30 19:28,music-lessons,v0427,Google Search,whatsapp
+2026-10-30 19:29,book-shop,v0731,Direct,form
+2026-10-30 20:46,music-lessons,v0425,Google Maps,whatsapp
+2026-10-30 21:12,flower-shop,v0244,Direct,form
+2026-10-30 21:33,book-shop,v0729,Social,whatsapp
+2026-10-31 08:04,music-lessons,v0431,Google Search,whatsapp
+2026-10-31 08:43,book-shop,v0734,Direct,form
+2026-10-31 12:23,flower-shop,v0247,Google Search,form
+2026-10-31 13:11,flower-shop,v0246,Google Search,form
+2026-10-31 14:13,book-shop,v0735,Google Search,whatsapp
+2026-10-31 15:30,music-lessons,v0429,Google Search,phone
+2026-10-31 18:09,book-shop,v0734,Direct,form
+2026-10-31 19:16,music-lessons,v0430,Google Search,whatsapp
+2026-10-31 19:22,book-shop,v0736,Google Search,email
